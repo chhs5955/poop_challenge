@@ -1,0 +1,6 @@
+{
+  "name": "꼬마 변기 대작전",
+  "description": "깔끔하고 귀여운 2D 스타일의 단일 index.html 변기 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
